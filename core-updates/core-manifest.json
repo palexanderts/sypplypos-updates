@@ -1,12 +1,12 @@
 {
     "schemaVersion":  1,
     "product":  "Sypply POS Core",
-    "version":  "1.2.2",
-    "publishedAtUtc":  "2026-12-02T14:30:01.6116273Z",
+    "version":  "1.2.3",
+    "publishedAtUtc":  "2026-12-08T21:53:56.5901128Z",
     "package":  {
-                    "fileName":  "SypplyPOSCore-1.2.2.zip",
-                    "url":  "https://palexanderts.github.io/sypplypos-updates/core-updates/SypplyPOSCore-1.2.2.zip",
-                    "sha256":  "b90ad4a39715aae8f80c2a2a3a26a1ea081526ae9673ff1b4264084cb4d361b9",
-                    "sizeBytes":  67777281
+                    "fileName":  "SypplyPOSCore-1.2.3.zip",
+                    "url":  "https://palexanderts.github.io/sypplypos-updates/core-updates/SypplyPOSCore-1.2.3.zip",
+                    "sha256":  "6c10c21b87d35958c7f0d0d5c0f53deb84f7a197cdb8dbfbd39d85ebffc067e5",
+                    "sizeBytes":  67777372
                 }
 }
